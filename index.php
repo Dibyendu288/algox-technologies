@@ -113,7 +113,7 @@
                         <li><i class="fa-solid fa-check text-blue-500 mr-2"></i> Live Option Chain & Real-Time Greeks</li>
                         <li><i class="fa-solid fa-check text-blue-500 mr-2"></i> Payoff Diagrams & Strategy Builder</li>
                         <li><i class="fa-solid fa-check text-blue-500 mr-2"></i> Historical Tick-by-Tick Backtesting</li>
-                        <li><i class="fa-solid fa-check text-blue-500 mr-2"></i> Zero-Risk Virtual Capital Portfoliosbb</li>
+                        <li><i class="fa-solid fa-check text-blue-500 mr-2"></i> Zero-Risk Virtual Capital Portfolios</li>
                     </ul>
                 </div>
                 <a href="https://algoxtrading-workstation.onrender.com" class="block text-center w-full py-3 rounded-lg bg-slate-900 text-white font-semibold hover:bg-blue-600 transition">
