@@ -116,7 +116,7 @@
                         <li><i class="fa-solid fa-check text-blue-500 mr-2"></i> Zero-Risk Virtual Capital Portfolios</li>
                     </ul>
                 </div>
-                <a href="contact.php?product=Option+Trading+Simulator" class="block text-center w-full py-3 rounded-lg bg-slate-900 text-white font-semibold hover:bg-blue-600 transition">
+                <a href="https://algoxtrading-workstation.onrender.com" class="block text-center w-full py-3 rounded-lg bg-slate-900 text-white font-semibold hover:bg-blue-600 transition">
                     Enquire Now
                 </a>
             </div>
